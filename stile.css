@@ -1,0 +1,11 @@
+/* Blu reale, oro e bianco (colori del logo) */
+body { margin: 0; background: #0b1f6b; color: #fff; font: 17px/1.6 system-ui, "Segoe UI", Arial, sans-serif; }
+main { max-width: 760px; margin: 0 auto; padding: 48px 24px 64px; }
+.sopra { color: #e8c35a; letter-spacing: .12em; text-transform: uppercase; font-size: 13px; margin: 0; }
+h1 { color: #f2d27a; font-size: 40px; margin: 8px 0 16px; border-bottom: 2px solid #c9a227; padding-bottom: 12px; }
+h2 { color: #f2d27a; font-size: 21px; margin-top: 32px; }
+.intro { font-size: 19px; }
+.data { color: #c9d3f5; font-size: 14px; }
+a { color: #f2d27a; }
+code { background: rgba(255,255,255,.12); padding: 1px 6px; border-radius: 4px; }
+.link { margin-top: 40px; font-size: 19px; }
